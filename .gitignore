@@ -1,0 +1,20 @@
+.Rhistory
+.RData
+.Rproj.user/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+.git_placeholder
+
+# Ignore other datasets
+Datasets/set_1/
+Datasets/set_2/
+Datasets/set_4/
+Datasets/set_5/
+Datasets/set_6/
+Datasets/set_7/
+Datasets/set_8/
+Datasets/set_9/
+Datasets/set_10/
+Datasets/set_11/
